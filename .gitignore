@@ -2,3 +2,8 @@
 data/
 __pycache__/
 hotels.csv
+*.joblib
+*.parquet
+hotel_score_model_metadata.txt
+.ipynb_checkpoints/
+notebook_fixes.md
